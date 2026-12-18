@@ -14,7 +14,7 @@
 <br clear="both">
 
 <div data-importer="image" align="center">
-  <img data-importer="image" height="150" src="https://i.imgflip.com/65efzo.gif"  />
+  <img data-importer="image" height="150" src="[https://i.imgflip.com/65efzo.gif](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXVzaDV2cWhkaWk3angwYW4yejZkZHBkMHF3Nmt3dmtyZ2lqa2VxdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/dl5J48UhxATdtFyqlZ/giphy.gif)"  />
 </div>
 
 ###
