@@ -1,6 +1,6 @@
 <br clear="both">
 
-<h2 data-importer="text" align="center">Hola! I'm Neko a freshly graduated software dev!'</h2>
+<h2 data-importer="text" align="center">Hola! I'm Neko a freshly graduated software dev!</h2>
 
 ###
 
